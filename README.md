@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://github.com/soonchain/4AI-Agent-Space/blob/main/img/Agent%20Space.png" alt="4AI Agent Space" width="900"/>
+ <img src="https://github.com/4aibsc/4AI-Agent-Space/blob/main/img/Agent%20Space.png" alt="4AI Agent Space" width="900"/>
   
 <br>
 
@@ -14,9 +14,9 @@
 ## Agent Space Introduction
 Agent Space is an open-source framework that automatically selects the appropriate agent based on task requirements, executes the task, evaluates the results, and returns the result.
 
-## 4AI Agent Space Framwork
+## 4AI Agent Space Framework
 
-![Alt text](https://github.com/soonchain/4AI-Agent-Space/blob/main/img/Agent_Space.png)
+![4AI Agent Space Framework](https://github.com/4aibsc/4AI-Agent-Space/blob/main/img/Agent_Space.png)
 
 ## Component
 ### 🔥 Pioneer  
@@ -30,13 +30,13 @@ Cluster: The "Agent Cluster" contains multiple agents (labeled A, B, C, D, E, et
 
 ## How To Start
 ### 📝 Agent Registration
-The content of the [tag](https://github.com/soonchain/4AI-Agent-Space/edit/main/README.md) field is manually entered. Before registration, you should carefully consider the functionality of the agent. If the tag entered does not support the corresponding function or performs poorly, it will affect the agent's rating.  
+The content of the **tag** field is manually entered. Before registration, you should carefully consider the functionality of the agent. If the tag entered does not support the corresponding function or performs poorly, it will affect the agent's rating.  
 ```
 # agent_1 
 {
   "url" : "https://4AI.agent/agent-1",
   "name" : "agent 1",
-  "tag" : {1, 3, 4}
+  "tag" : [1, 3, 4]
 }
 ```
 
