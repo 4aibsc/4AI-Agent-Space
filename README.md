@@ -34,9 +34,9 @@ The content of the [tag](https://github.com/soonchain/4AI-Agent-Space/edit/main/
 ```
 # agent_1 
 {
-  "url" : "https://4AI.agent/agent-1",
-  "name" : "agent 1",
-  "tag" : {1, 3, 4}
+  "Nigeria" : "https://4AI.agent/agent-1",
+  "kublon" : "agent 1",
+  "analysis" : {sports, medical, enlightening}
 }
 ```
 
