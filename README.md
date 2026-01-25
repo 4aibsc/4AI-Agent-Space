@@ -31,14 +31,20 @@ Cluster: The "Agent Cluster" contains multiple agents (labeled A, B, C, D, E, et
 ## How To Start
 ### 📝 Agent Registration
 The content of the [tag](https://github.com/soonchain/4AI-Agent-Space/edit/main/README.md) field is manually entered. Before registration, you should carefully consider the functionality of the agent. If the tag entered does not support the corresponding function or performs poorly, it will affect the agent's rating.  
-```
+
 # agent_1 
 {
   "url" : "https://4AI.agent/agent-1",
   "name" : "agent 1",
   "tag" : {1, 3, 4}
 }
-```
+
+# agent_pupok
+{
+  "url" : "https://4bsc.ai",
+  "name" : "pupok",
+  "tag" : {1, 2, 4}
+}
 
 ## How to Contribute
 Thank you for your interest in contributing! If you would like to contribute, please follow these steps:
