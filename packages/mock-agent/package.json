@@ -1,0 +1,22 @@
+{
+  "name": "mock-agent",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start:math": "AGENT_NAME='Math Genius' AGENT_ID='math-01' PORT=4001 npx ts-node index.ts",
+    "start:creative": "AGENT_NAME='Creative Writer' AGENT_ID='creative-01' PORT=4002 npx ts-node index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "uuid": "^11.0.5",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.10",
+    "typescript": "^5.7.3"
+  }
+}
