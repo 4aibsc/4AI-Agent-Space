@@ -22,9 +22,8 @@ Agent Space is an open-source framework that automatically selects the appropria
 
 The project is organized as a modular monorepo:
 
-- **`packages/root-agent`**: The core "brain" of the framework. It handles agent selection logic, task routing, and evaluation.
-- **`packages/sdk-pioneer`**: SDK for users to initiate tasks.
-- **`packages/shared`**: Common TypeScript types and schemas used across the ecosystem.
+- **`packages/mock-agent`**: A template for creating worker agents that perform the actual tasks.
+- **`packages/root-agent`**: The core "brain" of the framework. It handles agent selection, task routing via HTTP, and dynamic registration.
 
 ## 🚀 Components
 
@@ -59,6 +58,17 @@ npm install
 npx ts-node index.ts
 ```
 
+### Running the Mock Agents
+You can run multiple instances of the mock agent with different personalities:
+
+```bash
+cd packages/mock-agent
+npm install
+npm run start:math      # Starts on port 4001
+# In another terminal:
+npm run start:creative  # Starts on port 4002
+```
+
 ### Running a Pioneer Example
 ```bash
 cd packages/sdk-pioneer
@@ -67,15 +77,16 @@ npx ts-node example.ts
 ```
 
 ## 📝 Agent Registration
-Agents are currently registered in the Root Agent's internal registry. Future updates will include a dynamic registration API.
+Agents can be registered statically in the Root Agent or dynamically via the registration API:
 
+**Endpoint:** `POST /agent/register`
 ```json
 {
-  "id": "agent-1",
-  "url": "https://4AI.agent/agent-1",
-  "name": "agent 1",
-  "tag": ["math", "logic"],
-  "rating": 4.5
+  "id": "agent-xyz",
+  "url": "http://localhost:5000",
+  "name": "New Dynamic Agent",
+  "tags": ["translation", "search"],
+  "rating": 5.0
 }
 ```
 
