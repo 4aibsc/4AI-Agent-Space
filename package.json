@@ -1,0 +1,13 @@
+{
+  "name": "4ai-agent-space",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">  <img src=\"https://github.com/soonchain/4AI-Agent-Space/blob/main/img/Agent%20Space.png\" alt=\"4AI Agent Space\" width=\"900\"/>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
